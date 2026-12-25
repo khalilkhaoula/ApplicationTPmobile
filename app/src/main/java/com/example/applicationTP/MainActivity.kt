@@ -85,7 +85,6 @@ fun ProductScreen() {
                         message = "Produit introuvable"
                     } else {
                         products[index] = Product(editName, p)
-                        message = "Prix modifié"
                         editName = ""
                     }
                 }) {
